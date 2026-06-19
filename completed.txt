@@ -1,0 +1,5 @@
+tasks/generated_001.txt
+tasks/generated_002.txt
+tasks/learn_testing_001.txt
+tasks/learn_automation_001.txt
+tasks/learn_generic_coding_001.txt
