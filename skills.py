@@ -1,4 +1,5 @@
 from pathlib import Path
+from config import WORKSPACE_DIR
 
 
 class Skill:
@@ -30,7 +31,7 @@ class HelloSkill(Skill):
     ):
 
         Path(
-            "workspace/hello.py"
+            WORKSPACE_DIR / "hello.py"
         ).write_text(
             'print("hello")\n'
         )
@@ -50,7 +51,7 @@ class CatSkill(Skill):
     ):
 
         Path(
-            "workspace/cat.py"
+            WORKSPACE_DIR / "cat.py"
         ).write_text(
             'print("meow")\n'
         )
@@ -69,7 +70,7 @@ class AutomationSkill(Skill):
     ):
 
         Path(
-            "workspace/automate.py"
+            WORKSPACE_DIR / "automate.py"
         ).write_text(
             'print("automated")\n'
         )
@@ -88,7 +89,7 @@ class TestSkill(Skill):
     ):
 
         Path(
-            "workspace/test.py"
+            WORKSPACE_DIR / "test.py"
         ).write_text(
             'print("testing")\n'
         )

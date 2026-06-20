@@ -1,15 +1,10 @@
 import subprocess
+import sys
+from pathlib import Path
 
-result = subprocess.run(
-    [
-        "python",
-        "workspace/test.py"
-    ],
-    capture_output=True,
-    text=True
-)
-
-assert (
-    result.stdout.strip()
-    == "testing"
-)
+workspace = Path(__file__).resolve().parent.parent / "workspace"
+result = subprocess.run([
+    sys.executable,
+    str(workspace / "test.py")
+], capture_output=True, text=True)
+assert result.stdout.strip() == "testing"

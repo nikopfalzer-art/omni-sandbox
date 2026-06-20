@@ -1,1 +1,1 @@
-print("automated")
+"automated"

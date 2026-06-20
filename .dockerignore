@@ -1,0 +1,22 @@
+# Don't bake the organism's own runtime state into the image -- it
+# should only ever exist inside the mounted volumes (see compose file),
+# never as part of the immutable code layer.
+state/
+goals/
+tasks/
+workspace/
+lessons/
+logs/
+
+# Keep .gitkeep markers out of the image; the dirs themselves are
+# created explicitly in the Dockerfile.
+**/.gitkeep
+
+__pycache__/
+*.pyc
+.git/
+.gitignore
+
+# Vision datasets/models are large and not part of the Tier 0/1 image.
+datasets/
+organs/eyes/models/

@@ -1,10 +1,61 @@
-venv/
+# Python
 __pycache__/
-*.pth
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Virtual environments
+env/
+ENV/
+docker/
+
+# Models
 *.pt
-*.ckpt
-*.safetensors
+*.pth
 *.onnx
-dataset/images/
+*.gguf
+*.safetensors
+
+# Datasets
+dataset/
+datasets/
+data/
+recordings/
+captures/
+
+# Training outputs
 runs/
 logs/
+checkpoints/
+tensorboard/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# Linux
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.*
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Local RAG collections
+chroma/
+vectorstore/
+embeddings/
+
+# Ollama/OpenWebUI exports (if any)
+exports/

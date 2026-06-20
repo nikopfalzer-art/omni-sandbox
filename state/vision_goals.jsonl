@@ -1,0 +1,1 @@
+{"type": "vision_confusion", "goal": "Distinguish l from 1", "expected": "l", "observed": "1", "errors": 4, "extra_samples": 500}

@@ -1,0 +1,20 @@
+# Vision Confusion Task
+# Goal: Distinguish l from 1
+
+Goal: Distinguish l from 1
+Expected: l
+Observed: 1
+Error Count: 4
+
+Steps:
+1. Generate 500 l samples
+2. Generate 500 1 samples
+3. Retrain digital_text model
+4. Run benchmark
+5. Review vision_reports.jsonl
+
+Commands:
+  python tools/generate_digital_text_dataset.py --char l --count 500
+  python tools/generate_digital_text_dataset.py --char 1 --count 500
+  python organs/eyes/train_digital_text.py
+  python organs/eyes/benchmark.py

@@ -1,0 +1,5 @@
+{
+    "name": "handwriting",
+    "classes": 62,
+    "weights": "weights.pt"
+}

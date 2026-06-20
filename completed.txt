@@ -3,3 +3,7 @@ tasks/generated_002.txt
 tasks/learn_testing_001.txt
 tasks/learn_automation_001.txt
 tasks/learn_generic_coding_001.txt
+tasks/learn_python_001.txt
+tasks/learn_python_002.txt
+tasks/learn_multi-file_programs_001.txt
+tasks/learn_multi-file_programs_002.txt
